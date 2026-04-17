@@ -1,0 +1,13 @@
+{
+  "name": "Flutter Geliştirme Ortamı",
+  "image": "ghcr.io/cirruslabs/flutter:stable",
+  "customizations": {
+    "vscode": {
+      "settings": {},
+      "extensions": [
+        "dart-code.flutter",
+        "dart-code.dart-code"
+      ]
+    }
+  }
+}
